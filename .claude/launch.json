@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "dashboard-preview",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["test/serve.js", "C:/Users/user/AppData/Local/Temp/claude/s/496305552667/scratchpad/preview.html", "8765"],
+      "port": 8765
+    }
+  ]
+}
